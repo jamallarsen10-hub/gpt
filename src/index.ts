@@ -1,4 +1,4 @@
-import { Config } from "@remotion/cli/config";
+import { registerRoot } from 'remotion';
+import { RemotionRoot } from './Root';
 
-Config.setVideoImageFormat("jpeg");
-Config.setOverwriteOutput(true);
+registerRoot(RemotionRoot);
